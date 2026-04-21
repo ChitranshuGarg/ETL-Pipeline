@@ -1,0 +1,9 @@
+# =========================
+# data/sample_data.csv
+# =========================
+id,name,department,salary,joining_date,city
+1,John Doe,Engineering,500000,2022-01-15,Delhi
+2,Alice Smith,HR,400000,2021-07-23,Mumbai
+3,Bob Johnson,Finance,600000,2020-03-10,Bangalore
+4,Emma Davis,Engineering,700000,2019-11-05,Hyderabad
+5,Michael Brown,Sales,450000,2023-02-20,Chennai
